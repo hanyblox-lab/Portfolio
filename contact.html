@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Hany Khaled</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Hany Khaled</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="theme-switcher">
+            <button class="theme-btn" data-theme="ocean" title="Deep Ocean"></button>
+            <button class="theme-btn" data-theme="emerald" title="Dark Emerald"></button>
+            <button class="theme-btn" data-theme="violet" title="Midnight Violet"></button>
+            <button class="theme-btn" data-theme="paper" title="Warm Paper"></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Get in Touch</h2>
+            <p>Have a project idea, collaboration, or question? Send a message or reach out directly.</p>
+        </section>
+
+        <section class="contact-container">
+            <form class="contact-form" id="contactForm">
+                <input type="hidden" name="access_key" value="b5d6854e-3a4d-465d-bc2f-fc5f52c30354">
+               <input type="text" name="name" placeholder="Your Name" required>
+               <input type="email" name="email" placeholder="Your Email" required>
+               <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+
+            <div class="contact-links">
+                <a href="https://github.com/hanyblox-lab" target="_blank" class="feature">
+                    <h3>GitHub</h3>
+                    <p>@hanyblox-lab — Explore my code & web projects.</p>
+                </a>
+                <a href="mailto:hany_blox@gmail.com" class="feature">
+                    <h3>Email</h3>
+                    <p>Drop a direct email anytime for inquiries.</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 All rights reserved.</p>
+    </footer>
+
+    <div class="cursor-glow"></div>
+    <script src="script.js"></script>
+</body>
+</html>

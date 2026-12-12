@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="cursor-glow"></div>
+    <header>
+        <h1>Welcome to My Portfolio</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="theme-switcher">
+                <button class="theme-btn active" data-theme="ocean" title="Ocean Blue"></button>
+                <button class="theme-btn" data-theme="emerald" title="Emerald Slate"></button>
+                <button class="theme-btn" data-theme="violet" title="Midnight Violet"></button>
+                <button class="theme-btn" data-theme="paper" title="Warm Paper"></button>
+                </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Explore Our Services</h2>
+            <p>We build clean, modern web experiences tailored to your goals</p>
+            <button type="button" class="btn" id="learnMoreBtn">Learn More</button>
+        </section>
+
+        <section class="features">
+            <div class="feature">
+                <h3>Frontend</h3>
+                <p>Clean, structured HTML and CSS interfaces built for speed, clarity, and visual balance.</p>
+            </div>
+            <div class="feature">
+                <h3>Landing Pages</h3>
+                <p>Focused landing pages designed to present your offer clearly and guide visitors to take action.</p>
+            </div>
+            <div class="feature">
+                <h3>RESPONSIVE UI</h3>
+                <p>Responsive user interfaces that provide an optimal viewing experience across a wide range of devices.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 All rights reserved.</p>
+    </footer>
+
+    <div class="cursor-glow"></div>
+    <div class="info-modal" id="learnMoreModal" aria-hidden="true">
+    <div class="info-modal-card">
+        <button type="button" class="close-modal" id="closeModalBtn" aria-label="Close">&times;</button>
+        <h3>Hany Khaled</h3>
+        <p>Frontend web builder and communications & networking student focused on clean UI, interactive browser experiments, Python, and practical networking.</p>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
