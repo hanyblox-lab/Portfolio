@@ -129,3 +129,33 @@ document.addEventListener('DOMContentLoaded', () => {
         document.body.classList.remove('page-leaving');
     });
 });
+const contactForm = document.getElementById('contactForm');
+const formStatus = document.getElementById('formStatus');
+
+if (contactForm) {
+  contactForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    if (formStatus) formStatus.textContent = 'Sending...';
+
+    const formData = new FormData(contactForm);
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: formData
+      });
+
+      const data = await response.json();
+
+      if (data.success) {
+        if (formStatus) formStatus.textContent = 'Message sent successfully!';
+        contactForm.reset();
+      } else {
+        if (formStatus) formStatus.textContent = data.message || 'Failed to send message.';
+      }
+    } catch (err) {
+      if (formStatus) formStatus.textContent = 'Network error. Please try again.';
+    }
+  });
+}
